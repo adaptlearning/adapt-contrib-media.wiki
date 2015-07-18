@@ -46,7 +46,15 @@ space.
 
 Further settings for this component are:
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+**Media options** (`_media`): The media options group will contain different values depending on the type of media: video or audio.  
+
+>**mp4** (`mp4`): File name (including path) of the video file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
+
+>**ogv** (`ogv`): File name (including path) of the video file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.ogv*).
+
+>**poster** (`poster`): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the *src* folder (e.g., *course/en/images/video-1.jpg*).
+
+>**cc** (`cc`):  Closed captions in multiple languages may be provided. Each object in this list contains values for **srclang** and **src**.  
 
 ##Limitations
  
