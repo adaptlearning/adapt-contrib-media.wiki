@@ -58,4 +58,5 @@ Further settings for this component are:
 
 ##Limitations
  
-Flash Player 10 is required for use with IE8.   
++ Flash Player 10 is required for use with IE8.   
++ **MediaElement** provides options to customize the media player. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework).
