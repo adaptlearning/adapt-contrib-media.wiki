@@ -4,7 +4,7 @@
 
 The **Media** component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format. IE8 does require Adobe Flash to be installed in order to play audio/video content.
  
-Link to [Usage and Tips](Usage-and-Tips)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-media/wiki/Usage-and-Tips)
 
 ##Installation
 
