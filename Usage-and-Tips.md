@@ -1,6 +1,3 @@
-##Usage  
-Bullets describing situations **Media** is good at addressing. 
-
 ###Layouts
 Single or spanned (full width).
 
