@@ -44,7 +44,7 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-Further settings for this component are:
+Further settings for this component are: `full`
 
 **Media options** (`_media`): The media options group will contain different values depending on the type of media: video or audio.  
 
