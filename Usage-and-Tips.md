@@ -13,6 +13,8 @@ On mobile it resizes to a single width span, so keep headings relatively short: 
 
 Here are some techniques for getting the most from **Media**:  
 
++ Double tab to enter full-screen mode.
+
 + Have you got a message that should be delivered by a key member of your organisation? You can use the Media component to show a talking head video or a narrated slideshow.  
 
 + Sometimes processes are best understood if they’re shown, so use a video to walk learners through.  
