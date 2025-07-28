@@ -2,7 +2,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media02.gif" alt="Media in action" align="right"> **Media** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-The **Media** component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format. IE8 does require Adobe Flash to be installed in order to play audio/video content.
+The **Media** component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format.
  
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-media/wiki/Usage-and-Tips)
 
@@ -57,6 +57,5 @@ Further settings for this component are:
 >**cc** (`cc`):  Closed captions in multiple languages may be provided. Each object in this list contains values for **srclang** and **src**.  
 
 ## Limitations
- 
-+ Flash Player 10 is required for use with IE8.   
+  
 + **MediaElement** provides options to customize the media player. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework).
